@@ -1,0 +1,160 @@
+/* CONFIGURACIÓN GENERAL */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background-color: #0d1b2a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* LOGO */
+.logo h1{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* MENÚ */
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* EFECTO HOVER */
+nav ul li a:hover{
+    color: #00b4d8;
+}
+
+/* SECCIONES */
+section{
+    padding: 40px;
+    text-align: center;
+}
+
+/* TÍTULOS */
+section h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #0d1b2a;
+}
+
+/* PÁRRAFOS */
+section p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* IMÁGENES */
+img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px;
+    transition: 0.4s;
+}
+
+/* EFECTO EN IMAGEN */
+img:hover{
+    transform: scale(1.05);
+}
+
+/* SERVICIOS */
+article{
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* LISTA PRODUCTOS */
+#productos ul{
+    list-style: none;
+}
+
+#productos ul li{
+    background-color: #00b4d8;
+    color: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+/* VIDEO */
+video{
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* FORMULARIO */
+form{
+    width: 60%;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* INPUTS */
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* BOTÓN */
+button{
+    background-color: #0d1b2a;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER BOTÓN */
+button:hover{
+    background-color: #00b4d8;
+}
+
+/* FOOTER */
+footer{
+    background-color: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
